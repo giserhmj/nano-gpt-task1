@@ -1,0 +1,20 @@
+GPT-mini-projection/.venv/
+GPT-mini-projection/doc/
+GPT-mini-projection/data/
+GPT-mini-projection/assets/
+GPT-mini-projection/__pycache__/
+GPT-mini-projection/Task1.md
+GPT-mini-projection/input.txt
+GPT-mini-projection/val.bin
+GPT-mini-projection/train.bin
+GPT-mini-projection/process_data.py
+GPT-mini-projection/prepare.py
+GPT-mini-projection/min-gpt/Scripts/
+GPT-mini-projection/min-gpt/share/
+GPT-mini-projection/min-gpt/Lib/
+# 虚拟环境
+.venv/
+min-gpt/
+venv/
+env/
+.venv

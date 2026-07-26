@@ -17,7 +17,7 @@ class GPTConfig:
     dropout: float = 0.3
     # 训练参数
     batch_size: int = 64
-    max_iters: int = 2000
+    max_iters: int = 500
     eval_interval: int = 300  # 评估间隔
     learning_rate: float = 3e-4
     eval_iters: int = 200  # Loss 评估的批次数量
@@ -245,7 +245,7 @@ def main():
     cfg = GPTConfig()
     # 2. 加载数据集
     try:
-        dataset = TextDataset(file_path="input.txt", config=cfg)
+        dataset = TextDataset(file_path="../data/input.txt", config=cfg)
     except FileNotFoundError:
         print("错误：未找到 input.txt 文件，请放置文本文件到同目录！")
         return
