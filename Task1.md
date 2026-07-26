@@ -252,6 +252,6 @@ GPT系列：**自回归语言损失（Next Token Prediction, NTP）**，最大�
 - 博客：The Illustrated Transformer、The Illustrated GPT\-2
 
 ## 八、下一步计划
-- 补充学习后端和数据库知识
-- 熟练使用GitHub和Git项目管理
-- 继续学习LLM相关的知识并与GIS相结合
+- 补充学习后端和数据库知识。
+- 熟练使用GitHub和Git项目管理。
+- 继续学习LLM相关的知识并与GIS相结合。
